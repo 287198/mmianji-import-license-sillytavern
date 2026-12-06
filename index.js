@@ -199,11 +199,6 @@ function installPanel() {
     if (!host) return setTimeout(installPanel, 500);
     const panel = makePanel();
     host.appendChild(panel);
-    panel.querySelector('.inline-drawer-toggle').addEventListener('click', function () {
-        panel.querySelector('.inline-drawer-content').classList.toggle('openDrawer');
-        panel.querySelector('.inline-drawer-icon').classList.toggle('down');
-        panel.querySelector('.inline-drawer-icon').classList.toggle('up');
-    });
     element('mmianji-license-submit').addEventListener('click', submitCode);
     element('mmianji-license-code').addEventListener('keydown', function (event) {
         if (event.key === 'Enter') submitCode();
